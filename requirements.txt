@@ -1,0 +1,13 @@
+Django==5.0.2
+djangorestframework==3.16.1
+django-cors-headers==4.7.0
+django-filter>=24,<26
+pymysql
+python-dateutil==2.9.0.post0
+requests==2.32.3
+cryptography==42.0.8
+# Producción (Render + Neon)
+gunicorn==23.0.0
+whitenoise==6.9.0
+dj-database-url==2.3.0
+psycopg[binary]==3.2.9
