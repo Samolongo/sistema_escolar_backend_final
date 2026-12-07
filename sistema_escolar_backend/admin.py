@@ -1,6 +1,6 @@
 from django.contrib import admin
 from django.utils import timezone
-from sistema_escolar_backend_final.models import Administradores, Maestros, Alumnos
+from sistema_escolar_backend.models import Administradores, Maestros, Alumnos
 
 # Textos que aparecen en la parte superior y en la pestaña del navegador
 admin.site.site_header = "Sistema Escolar - Administración"

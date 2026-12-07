@@ -4,8 +4,8 @@ from rest_framework import generics
 from rest_framework import permissions
 from rest_framework.response import Response
 
-from sistema_escolar_backend_final.models import Administradores, Alumnos, Maestros
-from sistema_escolar_backend_final.views.comun import prohibido, rol_de
+from sistema_escolar_backend.models import Administradores, Alumnos, Maestros
+from sistema_escolar_backend.views.comun import prohibido, rol_de
 
 # Roles que pueden consultar las estadísticas (son datos agregados, sin información personal)
 ROLES_PERMITIDOS = ("administrador", "maestro")

@@ -1,8 +1,8 @@
 from django.db.models import *
 from django.db import transaction
-from sistema_escolar_backend_final.serializers import UserSerializer
-from sistema_escolar_backend_final.serializers import *
-from sistema_escolar_backend_final.models import *
+from sistema_escolar_backend.serializers import UserSerializer
+from sistema_escolar_backend.serializers import *
+from sistema_escolar_backend.models import *
 from rest_framework import permissions
 from rest_framework import generics
 from rest_framework import status
@@ -10,7 +10,7 @@ from rest_framework.response import Response
 from django.contrib.auth.models import Group
 from django.utils import timezone
 from rest_framework.authtoken.models import Token
-from sistema_escolar_backend_final.views.comun import (
+from sistema_escolar_backend.views.comun import (
     CAMPOS_USUARIO, respuesta_faltantes, mayusculas, rol_de, prohibido, buscar_perfil
 )
 

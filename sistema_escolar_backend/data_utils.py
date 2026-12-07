@@ -1,4 +1,4 @@
-from sistema_escolar_backend_final.models import *
+from sistema_escolar_backend.models import *
 import json
 import requests
 import datetime

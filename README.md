@@ -90,13 +90,13 @@ Se configuran en el panel de Render; **nunca** se suben al repositorio (ver `.en
 - **Base de datos:** PostgreSQL gratuito en Neon.
 - **Servicio web en Render:**
   - Build Command: `bash build.sh` (instala dependencias, ejecuta `collectstatic` y `migrate`).
-  - Start Command: `gunicorn sistema_escolar_backend_final.wsgi:application`
+  - Start Command: `gunicorn sistema_escolar_backend.wsgi:application`
   - Versión de Python: 3.12 (archivo `.python-version`).
 
 ## Estructura principal
 
 ```
-sistema_escolar_backend_final/
+sistema_escolar_backend/
   models.py        Administradores, Maestros, Alumnos y BearerTokenAuthentication
   serializers.py   serializadores de usuarios y perfiles
   urls.py          rutas del API
