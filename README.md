@@ -15,7 +15,7 @@ API REST del Sistema Escolar: autenticación con token, roles (administrador, ma
 |---|---|---|
 | Administrador | `samuel@buap.mx` | `123456789` |
 | Maestro | `ramon@buap.mx` | `11111111` |
-| Alumno | `miguel@alm.buap.mx` | `miguel1234` |
+| Alumno | `miguel@alm.buap.mx` | `22222222` |
 
 ## Tecnologías
 
