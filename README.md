@@ -13,9 +13,9 @@ API REST del Sistema Escolar: autenticación con token, roles (administrador, ma
 
 | Rol | Correo (username) | Contraseña |
 |---|---|---|
-| Administrador | `admin.prueba@sistemaescolar.mx` | `CAMBIA-ESTO` |
-| Maestro | `maestro.prueba@sistemaescolar.mx` | `CAMBIA-ESTO` |
-| Alumno | `alumno.prueba@sistemaescolar.mx` | `CAMBIA-ESTO` |
+| Administrador | `samuel@buap.mx` | `123456789` |
+| Maestro | `ramon@buap.mx` | `11111111` |
+| Alumno | `miguel@alm.buap.mx` | `miguel1234` |
 
 ## Tecnologías
 
@@ -118,3 +118,4 @@ Se utilizó **Claude (Anthropic)** como asistente para: comparar el proyecto con
 
 - Dulce María Hernández Cervantes
 - Anna Yuruen Centeno Gámez
+- Samuel Naranjo Madrigal
