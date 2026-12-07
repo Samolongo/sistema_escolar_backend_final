@@ -37,7 +37,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'rest_framework.authtoken',       # conserva soporte de tokens de DRF
     'corsheaders',                    # librería CORS actualizada
-    'sistema_escolar_backend',
+    'sistema_escolar_backend_final_final',
 ]
 
 MIDDLEWARE = [
@@ -58,7 +58,7 @@ CORS_ALLOWED_ORIGINS = ['http://localhost:4200'] + lista_entorno("CORS_ALLOWED_O
 CSRF_TRUSTED_ORIGINS = lista_entorno("CORS_ALLOWED_ORIGINS")
 CORS_ALLOW_CREDENTIALS = True
 
-ROOT_URLCONF = 'sistema_escolar_backend.urls'
+ROOT_URLCONF = 'sistema_escolar_backend_final_final.urls'
 
 
 MEDIA_URL = "/media/"
@@ -87,7 +87,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'sistema_escolar_backend.wsgi.application'
+WSGI_APPLICATION = 'sistema_escolar_backend_final_final.wsgi.application'
 
 if EN_PRODUCCION:
     # Producción: PostgreSQL en Neon. La cadena de conexión llega en la variable DATABASE_URL
@@ -131,7 +131,7 @@ REST_FRAMEWORK = {
     'PAGE_SIZE': 10,
     # Bearer va primero: es el que define la cabecera WWW-Authenticate y hace que DRF responda 401 (y no 403) sin token o con token inválido
     'DEFAULT_AUTHENTICATION_CLASSES': (
-        'sistema_escolar_backend.models.BearerTokenAuthentication',
+        'sistema_escolar_backend_final_final.models.BearerTokenAuthentication',
         'rest_framework.authentication.SessionAuthentication',
     ),
     'DEFAULT_FILTER_BACKENDS': (

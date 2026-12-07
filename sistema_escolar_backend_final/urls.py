@@ -3,11 +3,11 @@ from django.urls import path, include
 from django.conf import settings
 from django.conf.urls.static import static
 from .views.bootstrap import VersionView
-from sistema_escolar_backend.views import administradores
-from sistema_escolar_backend.views import auth
-from sistema_escolar_backend.views import alumnos
-from sistema_escolar_backend.views import maestros
-from sistema_escolar_backend.views import graficas
+from sistema_escolar_backend_final.views import administradores
+from sistema_escolar_backend_final.views import auth
+from sistema_escolar_backend_final.views import alumnos
+from sistema_escolar_backend_final.views import maestros
+from sistema_escolar_backend_final.views import graficas
 
 urlpatterns = [
     #Panel de administración de Django

@@ -5,7 +5,7 @@ import sys
 
 
 def main():
-    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'sistema_escolar_backend.settings')
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'sistema_escolar_backend_final_final.settings')
     try:
         from django.core.management import execute_from_command_line
     except ImportError as exc:

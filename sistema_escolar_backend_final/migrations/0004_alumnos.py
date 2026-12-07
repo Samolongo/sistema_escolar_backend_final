@@ -8,7 +8,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('sistema_escolar_backend', '0003_alter_maestros_materias_array'),
+        ('sistema_escolar_backend_final', '0003_alter_maestros_materias_array'),
         migrations.swappable_dependency(settings.AUTH_USER_MODEL),
     ]
 

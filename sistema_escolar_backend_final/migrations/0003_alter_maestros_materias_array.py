@@ -5,7 +5,7 @@ from django.db import migrations, models
 
 def normalizar_materias(apps, schema_editor):
     # Garantiza que el texto existente sea JSON válido antes de convertir la columna
-    Maestros = apps.get_model('sistema_escolar_backend', 'Maestros')
+    Maestros = apps.get_model('sistema_escolar_backend_final', 'Maestros')
     for maestro in Maestros.objects.all():
         try:
             json.loads(maestro.materias_array)
@@ -17,7 +17,7 @@ def normalizar_materias(apps, schema_editor):
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('sistema_escolar_backend', '0002_administradores_maestros_delete_profiles'),
+        ('sistema_escolar_backend_final', '0002_administradores_maestros_delete_profiles'),
     ]
 
     operations = [
